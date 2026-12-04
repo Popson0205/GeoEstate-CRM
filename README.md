@@ -88,3 +88,4 @@ cd frontend && npm install && npm run dev
 cd backend && cp .env.test.example .env.test && python -m pytest -q     # needs PostgreSQL with a crm_test database
 cd frontend && npm test && npm run typecheck
 ```
+
